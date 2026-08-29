@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tu Tienda | Ropa con Estilo</title>
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Tu Tienda - Nueva Colección" />
+    <meta property="og:description" content="Ropa de tendencia. Envíos en Cagua, Turmero y a nivel nacional." />
+    <meta property="og:image" content="https://tu-dominio.com/imagen-compartir.jpg" />
+
+    <style>
+        /* =========================================
+           VARIABLES: ¡MODIFICA LOS COLORES AQUÍ!
+           ========================================= */
+        :root {
+            --bg-color: #f4f4f5; /* Color de fondo de la página */
+            --text-color: #18181b; /* Color del texto principal */
+            --button-bg: #18181b; /* Color de fondo de los botones */
+            --button-text: #ffffff; /* Color del texto de los botones */
+            --button-hover: #3f3f46; /* Color del botón al pasar el mouse */
+            --accent-color: #e11d48; /* Color para destacar (ej. botón de promo) */
+        }
+
+        /* Reset y estilos base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 480px; /* Ancho ideal para celulares */
+            text-align: center;
+        }
+
+        /* Foto de perfil / Logo */
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 1rem;
+            border: 3px solid var(--button-bg);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .username {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .bio {
+            font-size: 1rem;
+            color: #52525b;
+            margin-bottom: 2rem;
+            line-height: 1.5;
+        }
+
+        /* Contenedor de enlaces */
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        /* Estilo de los botones */
+        .link-btn {
+            display: block;
+            background-color: var(--button-bg);
+            color: var(--button-text);
+            text-decoration: none;
+            padding: 1rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .link-btn:hover {
+            background-color: var(--button-hover);
+            transform: translateY(-2px);
+        }
+
+        /* Botón destacado (Para promociones o WhatsApp) */
+        .link-btn.highlight {
+            background-color: var(--accent-color);
+            color: white;
+            animation: pulse 2s infinite;
+        }
+
+        .link-btn.highlight:hover {
+            background-color: #be123c;
+        }
+
+        /* Animación para el botón destacado */
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(225, 29, 72, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(225, 29, 72, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(225, 29, 72, 0); }
+        }
+
+        /* Redes sociales pequeñas */
+        .social-icons {
+            margin-top: 2.5rem;
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+        }
+
+        .social-icons a {
+            color: var(--text-color);
+            text-decoration: none;
+            font-size: 1.5rem;
+            transition: color 0.3s;
+        }
+
+        .social-icons a:hover {
+            color: var(--accent-color);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="https://via.placeholder.com/150" alt="Logo de la tienda" class="profile-img">
+        
+        <h1 class="username">Tu Tienda Outfit</h1>
+        <p class="bio">Ropa de tendencia para ti. ⚡<br>Envíos en Cagua, Turmero y a nivel nacional.</p>
+
+        <div class="links">
+            <a href="https://wa.me/584120000000?text=Hola,%20vengo%20de%20Instagram%20y%20quiero%20información" class="link-btn highlight" target="_blank">
+                📲 Comprar por WhatsApp
+            </a>
+
+            <a href="ENLACE_A_TU_CATALOGO" class="link-btn" target="_blank">
+                ✨ Ver Nueva Colección
+            </a>
+
+            <a href="ENLACE_A_OFERTAS" class="link-btn" target="_blank">
+                🔥 Ofertas de la Semana
+            </a>
+
+            <a href="ENLACE_A_METODOS_DE_PAGO" class="link-btn" target="_blank">
+                💳 Métodos de Pago y Envíos
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
